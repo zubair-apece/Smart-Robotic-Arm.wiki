@@ -2,11 +2,11 @@
 
 ## Design of The Robot:
 
-  The robot considered for inverse kinematics manipulation in this project is a five degree of freedom (5DOF) robotic manipulator. There are five joints and a grip as the end effector for picking the object. The mechanical drawing of the robot is shown in figure (4.1).
+  The robot considered for inverse kinematics manipulation in this project is a five degree of freedom (5DOF) robotic manipulator. There are five joints and a grip as the end effector for picking the object. The mechanical drawing of the robot is shown in figure 1.
 
 ![image](https://cloud.githubusercontent.com/assets/19586511/25285004/9e0f373a-266d-11e7-8582-8d4471857bb3.png)
 
-Figure 4.1: Structural design of the manipulator
+Figure 1: Structural design of the manipulator
  Kinematics of The Robot:
 
   “Kinematics is the science of motion that treats the subject without regard to the forces that cause it. Within the science of kinematics, one studies the position, the velocity, the acceleration, and all higher order derivatives of the position variables (with respect to time or any other variable(s)). Hence, the study of the kinematics of manipulators refers to all the geometrical and time-based properties of the motion.”
@@ -29,7 +29,7 @@ The simplified vector architecture of the robotic arm is shown in the fig 2
 ![image](https://cloud.githubusercontent.com/assets/19586511/25285101/fb7c25cc-266d-11e7-8e8d-1bdb1fc46350.png)
 
 
-Figure 4.2: Joints and links of the manipulator with vector frame
+Figure 2: Joints and links of the manipulator with vector frame
 
   Any robot can be described kinematically by giving the values of four quantities for each link. Two describe the link itself, and two describe the link's connection to a neighboring link. In the usual case of a revolute joint, theta(the angle) is called the joint variable, and the other three quantities would be fixed link parameters. For prismatic joints, the length of the link is the joint variable, and the other three quantities are fixed link parameters. The definition of mechanisms by means of these quantities is a convention usually called the Denavit—Hartenberg notation.
   The link parameters of the robot arm is tabulated in table 4.1 in DH notation
@@ -53,7 +53,7 @@ From this equation, the forward kinematics of the manipulator can be obtained
 ![image](https://cloud.githubusercontent.com/assets/19586511/25285899/bee310a0-2670-11e7-9186-94c3a835f7a5.png)
 
 
-Figure 4.3: Inverse kinematics calculation
+Figure 3: Inverse kinematics calculation
 
 The angle of the first joint can be found easily by,
 
