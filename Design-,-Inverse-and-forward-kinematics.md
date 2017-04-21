@@ -34,7 +34,8 @@ Figure 2: Joints and links of the manipulator with vector frame
   Any robot can be described kinematically by giving the values of four quantities for each link. Two describe the link itself, and two describe the link's connection to a neighboring link. In the usual case of a revolute joint, theta(the angle) is called the joint variable, and the other three quantities would be fixed link parameters. For prismatic joints, the length of the link is the joint variable, and the other three quantities are fixed link parameters. The definition of mechanisms by means of these quantities is a convention usually called the Denavit—Hartenberg notation.
   The link parameters of the robot arm is tabulated in table 1 in DH notation
 
-![image](https://cloud.githubusercontent.com/assets/19586511/25285495/45419358-266f-11e7-89bd-13edff4d0aa3.png)
+![image](https://cloud.githubusercontent.com/assets/19586511/25296317/84bfbb9a-269c-11e7-84c4-47e27401e9af.png)
+
 
 Here,
 
