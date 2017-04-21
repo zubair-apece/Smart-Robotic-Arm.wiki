@@ -32,7 +32,7 @@ The simplified vector architecture of the robotic arm is shown in the fig 2
 Figure 2: Joints and links of the manipulator with vector frame
 
   Any robot can be described kinematically by giving the values of four quantities for each link. Two describe the link itself, and two describe the link's connection to a neighboring link. In the usual case of a revolute joint, theta(the angle) is called the joint variable, and the other three quantities would be fixed link parameters. For prismatic joints, the length of the link is the joint variable, and the other three quantities are fixed link parameters. The definition of mechanisms by means of these quantities is a convention usually called the Denavit—Hartenberg notation.
-  The link parameters of the robot arm is tabulated in table 4.1 in DH notation
+  The link parameters of the robot arm is tabulated in table 1 in DH notation
 
 ![image](https://cloud.githubusercontent.com/assets/19586511/25285495/45419358-266f-11e7-89bd-13edff4d0aa3.png)
 
@@ -48,7 +48,7 @@ From this equation, the forward kinematics of the manipulator can be obtained
 
 ## Finding the Inverse Kinematics of the Manipulator: 
  
-  The geometric approach has been followed in order to find the inverse kinematics of this robotic manipulator. Fig (4.3) shows the manipulator where the tool point is at the position P(X, Y, Z). The joint angles are θ_1, θ_2, θ_3, θ_4. For the Simplicity of the calculation, θ_5 is not considered because for the scope of this project the wrist rotation is not important. The axis, position, angles etc. are shown in color notation for the shake of comprehensibility.
+  The geometric approach has been followed in order to find the inverse kinematics of this robotic manipulator. Fig (3) shows the manipulator where the tool point is at the position P(X, Y, Z). The joint angles are θ_1, θ_2, θ_3, θ_4. For the Simplicity of the calculation, θ_5 is not considered because for the scope of this project the wrist rotation is not important. The axis, position, angles etc. are shown in color notation for the shake of comprehensibility.
 
 ![image](https://cloud.githubusercontent.com/assets/19586511/25285899/bee310a0-2670-11e7-9186-94c3a835f7a5.png)
 
